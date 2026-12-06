@@ -1,10 +1,10 @@
 ---
-name: hunan-grit
+name: follow-through
 license: MIT
 description: Follow a confirmed goal through execution and verification when an agent is about to stop at a milestone, a difficult check, a partial batch, or a failed attempt.
 ---
 
-# Hunan Grit
+# Follow-Through
 
 Use the principle that fits the decision in front of you. Keep the user's scope, permissions, and time or cost limits in view.
 

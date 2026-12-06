@@ -2,13 +2,14 @@ import { spawn } from 'node:child_process';
 
 const maxResponseBytes = 256 * 1024;
 
-/** Set HUNAN_GRIT_CODEX_BIN to the native executable if PATH only has an npm .cmd shim. */
+/** Set FOLLOW_THROUGH_CODEX_BIN to the native executable if PATH only has an npm .cmd shim. */
 export async function readCodexGoal(threadId, { timeoutMs = 3500 } = {}) {
   if (typeof threadId !== 'string' || !threadId.trim() || !Number.isFinite(timeoutMs) || timeoutMs <= 0) {
     return null;
   }
 
-  const binary = process.env.HUNAN_GRIT_CODEX_BIN || (process.platform === 'win32' ? 'codex.exe' : 'codex');
+  const binary = process.env.FOLLOW_THROUGH_CODEX_BIN || process.env.HUNAN_GRIT_CODEX_BIN ||
+    (process.platform === 'win32' ? 'codex.exe' : 'codex');
   let child;
   try {
     child = spawn(binary, ['app-server', '--listen', 'stdio://'], {
@@ -85,7 +86,7 @@ export async function readCodexGoal(threadId, { timeoutMs = 3500 } = {}) {
       id: 1,
       method: 'initialize',
       params: {
-        clientInfo: { name: 'hunan-grit', version: '1' },
+        clientInfo: { name: 'follow-through', version: '1' },
         capabilities: { experimentalApi: true },
       },
     });

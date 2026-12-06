@@ -4,12 +4,12 @@ Use the goal already attached to the session. If pasting a prompt from a goal-wr
 
 ## Codex
 
-Codex normally continues an active goal when the chat becomes idle. Hunan Grit adds an optional check a little earlier, when Codex emits a main-agent `Stop` event. The hook queries `thread/goal/get` for that event's session ID. If the goal is active and has budget left, it asks Codex to recheck the goal and carry out the next permitted step. When `stop_hook_active` is already true, the hook yields to Codex. [Codex Stop hooks](https://developers.openai.com/codex/hooks/#stop)
+Codex normally continues an active goal when the chat becomes idle. Follow-Through adds an optional check a little earlier, when Codex emits a main-agent `Stop` event. The hook queries `thread/goal/get` for that event's session ID. If the goal is active and has budget left, it asks Codex to recheck the goal and carry out the next permitted step. When `stop_hook_active` is already true, the hook yields to Codex. [Codex Stop hooks](https://developers.openai.com/codex/hooks/#stop)
 
 ### Enable the optional hook
 
-1. Install the skill in the project. The hook needs Node.js 18 or later and a local Codex CLI with Stop hooks and the app-server goal API. The CLI must use the same Codex home as the chat. On Windows, if only a `codex.cmd` shim is on PATH, set `HUNAN_GRIT_CODEX_BIN` to the full path to `codex.exe`.
-2. In the project's `.codex/hooks.json`, configure the command below. Replace the example path with the **absolute path** to the installed script. Forward slashes also work in Windows paths such as `C:/work/project/.agents/skills/hunan-grit/scripts/goal-stop.mjs`. If the file already contains hooks, append this command to its `Stop` handlers.
+1. Install the skill in the project. The hook needs Node.js 18 or later and a local Codex CLI with Stop hooks and the app-server goal API. The CLI must use the same Codex home as the chat. On Windows, if only a `codex.cmd` shim is on PATH, set `FOLLOW_THROUGH_CODEX_BIN` to the full path to `codex.exe`.
+2. In the project's `.codex/hooks.json`, configure the command below. Replace the example path with the **absolute path** to the installed script. Forward slashes also work in Windows paths such as `C:/work/project/.agents/skills/follow-through/scripts/goal-stop.mjs`. If the file already contains hooks, append this command to its `Stop` handlers.
 
    ```json
    {
@@ -19,7 +19,7 @@ Codex normally continues an active goal when the chat becomes idle. Hunan Grit a
            "hooks": [
              {
                "type": "command",
-               "command": "node \"/absolute/path/to/.agents/skills/hunan-grit/scripts/goal-stop.mjs\""
+               "command": "node \"/absolute/path/to/.agents/skills/follow-through/scripts/goal-stop.mjs\""
              }
            ]
          }

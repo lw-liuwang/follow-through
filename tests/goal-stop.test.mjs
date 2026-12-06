@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { decideCodexStop } from '../skills/hunan-grit/scripts/goal-stop.mjs';
+import { decideCodexStop } from '../skills/follow-through/scripts/goal-stop.mjs';
 
 const threadId = '019abcde-1234-7000-8000-000000000001';
 const otherThreadId = '019abcde-1234-7000-8000-000000000002';
