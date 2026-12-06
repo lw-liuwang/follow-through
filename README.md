@@ -1,12 +1,12 @@
-# 恰得苦、霸得蛮、耐得烦
+# Hunan Grit
 
-**Hunan Grit** is an agent skill inspired by a Hunan saying. Its three instructions apply at different moments in a task.
+Hunan Grit is an agent skill inspired by a saying from Hunan, China: take on hard work, persist through setbacks, and stay patient with the details.
 
-| Saying | When to use it | What the agent does |
+| Principle | When to use it | What the agent does |
 | --- | --- | --- |
-| 恰得苦 | An answer hinges on a difficult check. | Read the source, inspect the data, or run the test that can settle the question. |
-| 霸得蛮 | The first approach stalls. | Use evidence from the failure to choose a different approach. |
-| 耐得烦 | The work is repetitive and almost finished. | Account for every requested item, including the exceptions. |
+| Take on hard work | An answer hinges on a difficult check. | Read the source, inspect the data, or run the test that can settle the question. |
+| Persist through setbacks | The first approach stalls. | Use evidence from the failure to choose a different approach. |
+| Stay patient with the details | The work is repetitive and almost finished. | Account for every requested item, including the exceptions. |
 
 ## Install
 
@@ -38,4 +38,4 @@ For Codex, an optional Stop hook can request one more pass when the turn ends wi
 
 ## About the name
 
-The Hunan Research Institute of Culture and History describes 霸蛮 in terms of courage, taking responsibility, and persistence. The three instructions above interpret the saying for agent work. [Original article in Chinese](https://css.hunan.gov.cn/tslm/hxws/wssy/201602/hxwhyj/201609/t20160905_3253042.html)
+In its discussion of the saying, the Hunan Research Institute of Culture and History connects persistence with courage and a willingness to take responsibility. For an agent, that means following up on a failed check and verifying that the next attempt actually solved the problem. [Original article in Chinese](https://css.hunan.gov.cn/tslm/hxws/wssy/201602/hxwhyj/201609/t20160905_3253042.html)
