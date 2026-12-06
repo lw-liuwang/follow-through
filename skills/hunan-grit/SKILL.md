@@ -1,7 +1,7 @@
 ---
 name: hunan-grit
 license: MIT
-description: Use when a task has a difficult step the agent can investigate directly, a batch of items that must each be accounted for, or a failed approach that needs a fresh test. Guides follow-through on the user's requested outcome.
+description: Follow a confirmed goal through execution and verification when an agent is about to stop at a milestone, a difficult check, a partial batch, or a failed attempt.
 ---
 
 # Hunan Grit
@@ -27,3 +27,9 @@ Before reporting completion, reconcile the results with the original request. Fo
 ## When to finish
 
 Finish when the requested result holds up to the relevant check. If progress depends on a missing record, permission, or user decision, finish any independent work and report what you established, what remains open, and the specific input needed to proceed.
+
+When the host already has an active goal, use its objective, limits, and the user's latest instructions. Before ending a turn or marking the goal complete, compare the requested result with the evidence you have now. For example, if the goal requires a passing regression test and the patch is ready, run the test. If a required check fails, use that failure to choose the next action. Keep the goal open while an authorized step is available.
+
+Honor an explicit pause, exhausted budget, or request for a decision. Resume only under the host's normal controls. When a goal has been satisfied, mark it complete with the evidence the user needs to verify the result.
+
+For help configuring a Codex Stop hook or diagnosing a goal that stopped, consult [Goal mode](references/goal-mode.md).

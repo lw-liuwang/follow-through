@@ -30,6 +30,12 @@ If 38 of 40 transactions match, the agent should identify the remaining two. If 
 
 For a standing instruction, the [short AGENTS.md version](examples/AGENTS.md) contains three English bullets you can merge into an existing project or personal configuration.
 
+## When an agent stops early
+
+Keep using your existing goal-writing skill. With a native goal active, Hunan Grit asks the agent to check each acceptance criterion before it marks the goal complete.
+
+For Codex, an optional Stop hook can request one more pass when the turn ends with an active goal and budget remaining. Enable it separately in each project where you want that behavior. Claude Code has its own end-of-turn evaluator for native goals. See [Goal mode and hook setup](skills/hunan-grit/references/goal-mode.md).
+
 ## About the name
 
 The Hunan Research Institute of Culture and History describes 霸蛮 in terms of courage, taking responsibility, and persistence. The three instructions above interpret the saying for agent work. [Original article in Chinese](https://css.hunan.gov.cn/tslm/hxws/wssy/201602/hxwhyj/201609/t20160905_3253042.html)
